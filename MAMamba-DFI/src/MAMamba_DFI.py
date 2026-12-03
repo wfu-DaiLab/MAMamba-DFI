@@ -22,7 +22,7 @@ This repo is modified basing on Edge-Connect
 https://github.com/knazeri/edge-connect
 '''
 
-class MAMamba-DFI():
+class MAMamba_DFI():
     def __init__(self, config):
         self.config = config
 
