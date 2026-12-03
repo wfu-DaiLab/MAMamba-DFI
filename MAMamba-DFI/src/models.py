@@ -3,7 +3,7 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 import torch.nn.functional as F
-from .networks import MAMamba-DFI, Discriminator
+from .networks import MAMamba_DFI, Discriminator
 from .loss import AdversarialLoss, PerceptualLoss, StyleLoss, FocalFrequencyLoss
 
 
@@ -74,7 +74,7 @@ class InpaintingModel(BaseModel):
     def __init__(self, config):
         super(InpaintingModel, self).__init__('InpaintingModel', config)
 
-        generator = MAMamba-DFI()
+        generator = MAMamba_DFI()
         discriminator = Discriminator(in_channels=3, use_sigmoid=config.GAN_LOSS != 'hinge')
         if len(config.GPU) > 1:
             generator = nn.DataParallel(generator, config.GPU)
