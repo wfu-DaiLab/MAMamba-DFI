@@ -508,7 +508,7 @@ class Discriminator(BaseNetwork):
 
 
 
-class MAMamba-DFI(nn.Module):
+class MAMamba_DFI(nn.Module):
     def __init__(self,
                  inp_channels=4,
                  out_channels=3,
@@ -519,7 +519,7 @@ class MAMamba-DFI(nn.Module):
                  bias=False,
                  LayerNorm_type='WithBias',
                  ):
-        super(MAMamba-DFI, self).__init__()
+        super(MAMamba_DFI, self).__init__()
 
         self.patch_embed = GatedEmb(inp_channels, dim)
 
